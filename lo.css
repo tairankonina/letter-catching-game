@@ -1,0 +1,45 @@
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-image: url(אותיות-אב-חדש-300x199.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+#game-area {
+    position: relative;
+    width: 900px;
+    height: 3800px;
+    border: 2px solid black;
+    overflow: hidden;
+    margin: auto;
+    margin-top: auto;
+}
+
+.letter {
+    position: absolute;
+    font-size: 60px;
+    cursor: pointer;
+    color: rgb(75, 81, 79);
+}
+
+#counter {
+    font-size: 20px;
+    margin-top: 10px;
+}
+
+#missed-counter {
+    font-size: 20px;
+    margin-top: 10px;
+}
+
+#pause-button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+}

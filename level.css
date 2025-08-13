@@ -1,0 +1,48 @@
+body {
+    display: flex;
+    flex-direction: column;
+    /* מסדר את האלמנטים בעמודה */
+    align-items: center;
+    /* מרכז את האלמנטים */
+    height: 100vh;
+    /* גובה של 100% מהחלון */
+    margin: 0;
+    /* מבטל את השוליים של הדף */
+    background-image: url(אותיות-אב-חדש-300x199.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+p {
+    font-size: 70px;
+    /* גודל גופן גדול יותר לפסקה */
+    margin-bottom: 50px;
+    /* רווח בין הפסקה לכפתורים */
+}
+
+#divButton {
+    display: flex;
+    justify-content: center;
+}
+
+button {
+    font-size: 40px;
+    /* גודל גופן גדול יותר */
+    padding: 20px 40px;
+    /* רווח פנימי בתוך הכפתור */
+    margin: 0 40px;
+    /* רווח בין הכפתורים */
+    cursor: pointer;
+    /* משנה את הסמן לאצבע */
+    transition: all 0.3s ease;
+    /* מעבר חלק */
+}
+
+/* כאשר העכבר מעל הכפתור */
+button:hover {
+    background-color: #7c6370;
+    /* צבע ורוד */
+    transform: scale(1.2);
+    /* גידול של 20% */
+}

@@ -1,0 +1,70 @@
+body {
+    display: flex;
+    /* השתמש ב-flexbox */
+    justify-content: center;
+    /* מרכז אופקית */
+    align-items: center;
+    /* מרכז אנכית */
+    height: 100vh;
+    /* גובה מלא של המסך */
+    margin: 0;
+    /* לא להוסיף מרג'ין */
+    direction: rtl;
+    /* אם אתה רוצה טקסט מימין לשמאל */
+    background-image: url(אותיות-אב-חדש-300x199.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+#container {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+
+
+label {
+    display: block;
+    /* כל תווית חדשה בשורה חדשה */
+    margin-top: 10px;
+    /* מרחק בין השדה לתווית */
+    font-size: 20px;
+    /* גודל גופן */
+    font-weight: bold;
+    /* הפוך את הטקסט לבולט */
+    color: #333;
+    /* צבע טקסט כהה */
+    text-align: center;
+    /*Align text to the right*/
+}
+
+input {
+    margin-bottom: 10px;
+    /* מרחק בין השדות */
+    padding: 10px;
+    /* שטח פנימי בשדות */
+    width: 300px;
+    /* רוחב קבוע לשדות */
+}
+
+button {
+    padding: 10px 20px;
+    /* שטח פנימי בכפתור */
+    cursor: pointer;
+    /* מצביע על כך שזה כפתור */
+    transition: all 0.3s ease;
+    text-align: center;
+    /*Align text to the right*/
+    font-weight: bold;
+    /* הפוך את הטקסט לבולט */
+    color: #333;
+    /* צבע טקסט כהה */
+}
+
+button:hover {
+    background-color: #7c6370;
+    /* צבע ורוד */
+    transform: scale(1.2);
+    /* גידול של 20% */
+}
